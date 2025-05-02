@@ -1,0 +1,11 @@
+Below links will take you to the relevant sections in the detailed [User guide](./Guides-%E2%80%90-User-Guide-%E2%80%90-Company-Admin)
+
+1. [Setup & getting started documentation](./Guides-%E2%80%90-User-Guide-%E2%80%90-Company-Admin#setup--getting-started-documentation)
+1. [Access the app](./Guides-%E2%80%90-User-Guide-%E2%80%90-Company-Admin#access-the-app)
+1. [Log into app](./Guides-%E2%80%90-User-Guide-%E2%80%90-Company-Admin#log-into-app)
+1. Register in app - This is the same process as Village Resident - refer to [Register in ](./Guides-‐-User-Guide-‐-Village-Resident-or-End-User#register)
+1. Updating your profile in app - This is the same process as Village Resident - refer to [Updating your profile](./Guides-‐-User-Guide-‐-Village-Resident-or-End-User#updating-your-profile)
+1. [Managing locations in app](./Guides-%E2%80%90-User-Guide-%E2%80%90-Company-Admin#managing-locations-in-app)
+1. [Managing users of app](./Guides-%E2%80%90-User-Guide-%E2%80%90-Company-Admin#managing-users-of-app)
+1. [Logging & Monitoring](./Guides-%E2%80%90-User-Guide-%E2%80%90-Company-Admin#logging--monitoring)
+1. [Troubleshooting](./Guides-%E2%80%90-User-Guide-%E2%80%90-Company-Admin#troubleshooting)

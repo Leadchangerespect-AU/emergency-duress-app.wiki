@@ -29,11 +29,11 @@
 1. Open the app 
 2. Click on the "Sign In with Identity Provider"
 
-   ![image](https://github.com/user-attachments/assets/36fb7fa6-a3bf-4e58-b9db-e1b6c8ef935f)
+   ![01](https://github.com/user-attachments/assets/90e1c16d-ac77-4e40-af1b-33daacc32ed2)
 
 3. Enter your email address and password
 
-   ![image](https://github.com/user-attachments/assets/0c123038-82c7-4162-b18e-002a6404ff22)
+   ![02](https://github.com/user-attachments/assets/eb1b5826-cd5b-4ff3-96b3-d4c1125d98f9)
 
 4. If you provided the correct details, you will be automatically logged into the app as Village Resident.
    * If it is the first time you logged in, you will need to register
@@ -53,7 +53,7 @@
 2. Enter your information
 3. Accept the Terms & Conditions and Privay Policy and click "Register"
 
-   ![image](https://github.com/user-attachments/assets/7dab1070-e680-4f7e-93d1-0476bee03c1c)
+   ![03](https://github.com/user-attachments/assets/3c8df2fd-0d2d-490b-8175-af2b420867b0)
 
 ## Updating your profile
 **Overview:**
@@ -66,11 +66,11 @@
 1. Click on "Settings" icon at the bottom right of screen
 2. On the "Settings" page, click on "Profile"
 
-   ![image](https://github.com/user-attachments/assets/0068890e-9944-4377-9098-4461d9658b52)
+   ![04](https://github.com/user-attachments/assets/6036d29f-a699-4762-98bb-5d34e9102911)
 
 3. On the Profile page, update the necessary fields and click "Update Profile" 
 
-   ![image](https://github.com/user-attachments/assets/c4546706-dddf-4c2f-961c-9ad4190c3edf)
+   ![05](https://github.com/user-attachments/assets/84d761f6-9463-40ff-9fde-7935ad6fc0b9)
 
 
 ## Make an Emergency call
@@ -116,11 +116,11 @@ You have 3 different options when making a distress call
 2. Click on the red "Make Emergency Call" call button
    * Note: You may be asked to share your location - refer to [Sharing GPS location](#sharing-gps-location)
 
-   ![image](https://github.com/user-attachments/assets/99ad1778-54e4-4ea5-bd96-c70d07202c0d)
+   ![06](https://github.com/user-attachments/assets/75f3a3ca-7d60-40f7-932d-f9259499ed60)
 
 3. While you distress call is active (i.e. it has not be closed or cancelled), then red "Make Emergency Call" call button will be deactivated and the text on red button will say "Emergency Call Active"
 
-   ![image](https://github.com/user-attachments/assets/24899263-847c-41f7-97e4-95bf63e6d901)
+  ![07](https://github.com/user-attachments/assets/bbc53e47-d091-4d25-990c-c3b209b69dd2)
 
 
 ### 2. Make an anonymous Emergency call
@@ -139,7 +139,7 @@ You have 3 different options when making a distress call
 3. Click on the red "Make Emergency Call" call button
    * Note: You may be asked to share your location - refer to [Sharing GPS location](#sharing-gps-location)
 
-   ![image](https://github.com/user-attachments/assets/77bc8506-23a4-4752-a881-56ca974354ce)
+   ![08](https://github.com/user-attachments/assets/bf9bd351-6e67-4c00-a211-16da31d18573)
 
 4. While you distress call is active (i.e. it has not be closed or cancelled), then red "Make Emergency Call" call button will be deactivated and the text on red button will say "Emergency Call Active"
 
@@ -152,7 +152,7 @@ You have 3 different options when making a distress call
 **Step(s):**
 1. Click on the red "Emergency Call" button
 
-   ![image](https://github.com/user-attachments/assets/facb2d51-b181-403c-a982-2bf4b5d8db5f)
+   ![09](https://github.com/user-attachments/assets/ba021583-56ae-4221-92de-19abc81f9b67)
 
 ## Cancel an Emergency call
 If you made a call by mistake or no longer require assistance, then you can cancel a call. You will need to be logged into app in order to cancel the Emergency call.
@@ -162,14 +162,14 @@ Note: Security Responders, can't cancel an Emergency call. They can will "Close"
 1. If you don't see the orange "Cancel Emergency" button, then you first need to click on "Emergency" icon on the bottom left of your app
    * If you still don't see the orange "Cancel Emergency" button: If the red "Make Emergency Call" call button is active, then it means your last Emergency call is no longer active and it may have been cancelled/closed. Refer to "Viewing past incidents/duress call" below to check.
 
-   ![image](https://github.com/user-attachments/assets/00786739-b615-46a6-8463-4e60a2cff034)
+   ![10](https://github.com/user-attachments/assets/7aeebdf0-3b00-4926-83d5-58ec05598331)
 
 2. Click on "Cancel Emergency" button
 
 3. Specify the reason for cancelling the Emergency call and then click "Yes, Cancel"
    * If you clicked "Cancel Emergency" button by accident, then select "No, Keep Active"
 
-   ![image](https://github.com/user-attachments/assets/f63d8c4c-f0b5-4682-81de-6e823a61907e)
+   ![11](https://github.com/user-attachments/assets/2c17c6eb-45d4-4709-a3e6-3dbf8de21fda)
 
 ## Viewing past incidents/duress call
 **Overview:**
@@ -181,19 +181,19 @@ Note: Security Responders, can't cancel an Emergency call. They can will "Close"
 1. Click on "Settings" icon at the bottom right of screen
 2. On the "Settings" page, click on "Past Incidents"
  
-   ![image](https://github.com/user-attachments/assets/f7ed7c1e-7c47-4227-b99f-4f1dc583170f)
+   ![12](https://github.com/user-attachments/assets/f4799afa-df73-4d80-b4da-bc4bb8a8c8a9)
 
 3. A list of all emergency calls you made in the past 30 days will be displayed
 4. Click on 
    * one of the calls, if you would like to view additional information about the call (incl. cancellation / closure notes)
    * the left arrow next to "Incident History if you want to go back to previous screen
    
-   ![image](https://github.com/user-attachments/assets/a3a63a6c-d805-45d1-8402-23c6d72d7660)
+   ![13](https://github.com/user-attachments/assets/b04ad891-1cb8-48f2-8c28-104de141e1c7)
 
 5. The Incident record is displayed
    * Click on the left arrow next to "Incident Details" if you want to go back list of past incidents
    
-   ![image](https://github.com/user-attachments/assets/7edbfc8f-a844-4369-b0a5-03ad4e47d1c4)
+   ![14](https://github.com/user-attachments/assets/9d43c9e5-50e5-4e73-b5b6-1d1041352688)
 
 ## Viewing additional Company information
 **Overview:**
@@ -205,7 +205,7 @@ Note: Security Responders, can't cancel an Emergency call. They can will "Close"
 3. Select the applicable item you want to see more information about
    * Note: this will open a new page in you default browser of your device
 
-   ![image](https://github.com/user-attachments/assets/b1c8f22e-f33b-4172-8554-26a8f82f98f7)
+   ![15](https://github.com/user-attachments/assets/a81f1123-b60f-4069-8199-730cb3ac9b20)
 
 ## Sharing GPS location / Diagnostic data
 ### Sharing GPS location
@@ -238,11 +238,11 @@ Note: Security Responders, can't cancel an Emergency call. They can will "Close"
 1. Click on "Settings" icon at the bottom right of screen
 2. On the "Settings" page, click on "Diagnostics"
 
-   ![image](https://github.com/user-attachments/assets/155995f5-c536-4760-83c8-9011d0e55c00)
+   ![16](https://github.com/user-attachments/assets/047c534d-07e7-44cd-be33-aef9bbe5f23e)
 
 3. "Select" to share your data anonymously to help improve diagnostics or "Unselect" if you don't want to share your data
 
-   ![image](https://github.com/user-attachments/assets/574b6160-c9cb-4089-b82c-9e5cdc0f16f1)
+   ![17](https://github.com/user-attachments/assets/11e6e6af-8c4e-4d1c-846d-126728ec04d4)
 
 ## Sign out of app
 **Overview:**
@@ -252,5 +252,4 @@ Note: Security Responders, can't cancel an Emergency call. They can will "Close"
 1. Click on the 3 dots at the top right hand corner in app
 2. A pop-up menu will be displayed and in there, select "Sign Out"
 
-   ![image](https://github.com/user-attachments/assets/47deb247-d429-4cd7-904c-55d948fd64c1)
-
+  ![18](https://github.com/user-attachments/assets/47c510f0-5fee-4e26-b2cf-94ce66dbd70a)

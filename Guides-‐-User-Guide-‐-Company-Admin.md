@@ -30,11 +30,11 @@
 1. Open the app 
 2. Click on the "Sign In with Identity Provider"
 
-   ![image](https://github.com/user-attachments/assets/36fb7fa6-a3bf-4e58-b9db-e1b6c8ef935f)
+   ![01](https://github.com/user-attachments/assets/b2ea8c29-cb18-4c1b-a9df-e7664a574824)
 
 3. Enter your email address and password
 
-   ![image](https://github.com/user-attachments/assets/0c123038-82c7-4162-b18e-002a6404ff22)
+   ![02](https://github.com/user-attachments/assets/ba5bb65f-3452-44fa-a6cd-bb67c2d2305c)
 
 4. If you provided the correct details, you will be automatically logged into the app as Village Resident.
    * If it is the first time you logged in, you will need to register

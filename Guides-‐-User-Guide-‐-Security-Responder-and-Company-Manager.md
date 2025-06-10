@@ -37,8 +37,8 @@
 
 ## View list of emergency calls
 **Overview:**
-* Security Responder - You will only be able to access/see only OPEN emergency calls that are were made to **your** location(s)
-* Company Manager - You will only be able to access/see ANY emergency calls that are were made to **ALL** location(s)
+* Security Responder - You will be able to access/see only OPEN emergency calls that were made to **your** location(s)
+* Company Manager - You will be able to access/see ANY emergency calls that were made to **ALL** location(s)
 
 **Step(s):**
 1. Log into web app as either a Security Responder or Company Manager

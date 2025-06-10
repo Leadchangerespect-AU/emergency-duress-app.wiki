@@ -23,19 +23,19 @@
 1. Log into web app as an Admin user
 2. In the "Locations Management" page, click on "Edit" button of the related location you want to update
 
-   ![image](https://github.com/user-attachments/assets/315d2829-91e6-42d8-85df-d777ed0d699f)
+   ![01](https://github.com/user-attachments/assets/a4d7c959-b561-4458-870b-b6eea9389e39)
 
 3. If applicable, change the name of the location
 
-   ![image](https://github.com/user-attachments/assets/106aa79e-89d3-4883-ba36-c6cbe4c821e9)
+   ![02](https://github.com/user-attachments/assets/8a4e51cc-bc36-4b12-8ab1-1dfc30186d5b)
 
 4. If applicable, change the phone number and/or email of the location and click "Update location"
   
-   ![image](https://github.com/user-attachments/assets/48d70ddf-bce2-41c7-bc54-7b87218a6479)
+   ![03](https://github.com/user-attachments/assets/d60256d5-0b3e-44ce-808b-1f64e15a6e0d)
 
 5. Click "Update location" and updated location information will be displayed in location list
 
-   ![image](https://github.com/user-attachments/assets/76f7c3db-91e7-40ca-ad56-e3e660fecd38)
+   ![04](https://github.com/user-attachments/assets/f1548029-ef7c-47a9-9e4a-5a296190293d)
 
 ## Adding a new location
 **Steps:**
@@ -43,11 +43,11 @@
 2. In the "Locations Management" page, click on "Add location" button (button is above the list of locations)
 3. Add the name, phone number and telephone of the location and click "Add location"
 
-   ![image](https://github.com/user-attachments/assets/77d8f9dd-b887-4c68-a104-19defc791be3)
+   ![05](https://github.com/user-attachments/assets/5ae5f198-ba03-436e-b5fe-46f914023f9a)
 
 4. New location will be displayed in location list (ordered alphbetically)
 
-   ![image](https://github.com/user-attachments/assets/94bf07d8-7f15-4702-b89f-8c67dff6ed7a)
+   ![06](https://github.com/user-attachments/assets/47e3c03a-49be-426c-86cc-9800c3a88529)
 
 5. Assign Security Responders to the new location - refer to [Manage Security Responders for a given location](#manage-security-responders-for-a-given-location)
 
@@ -60,11 +60,11 @@
 1. Log into web app as an Admin user
 2. In the "Locations Management" page, click on "Delete" button of the related location you want to remove
 
-   ![image](https://github.com/user-attachments/assets/94bf07d8-7f15-4702-b89f-8c67dff6ed7a)
+   ![07](https://github.com/user-attachments/assets/f4988912-f846-4654-a5b0-050de3d8eb5e)
 
 3. Once the location was successfully deleted, the following message will be displayed above the "Add Location" button
 
-   ![image](https://github.com/user-attachments/assets/785b8abb-a71c-4d2f-a484-a905363404cd)
+   ![08](https://github.com/user-attachments/assets/f523ff2e-44cb-4ee8-92f0-40d5a0c0fb92)
 
 
 ## Manage Security Responders for a given location
@@ -77,17 +77,17 @@
 1. Log into web app as an Admin user
 2. In the "Locations Management" page, click on "Manage Security" button of the related location you want to update
 
-   ![image](https://github.com/user-attachments/assets/018f8f3b-8759-4b23-a653-1da4460d00f6)
+   ![09](https://github.com/user-attachments/assets/2cf2cc9c-d7c7-46f8-a014-5e9016700e7b)
 
 3. There are 2 methods of finding and adding a users as a security responder
    1. If the person's name are displayed in "Available Security Responders", then click on "Add" button next to to the person you want to add
    1. Search for the name of person you want to add. This will fiter the names in "Available Security Responders" list. Click "Add" button next to the person you want to add
 
-   ![image](https://github.com/user-attachments/assets/cab3ad77-024a-408b-ac6b-4ebfdae73944)
+   ![10](https://github.com/user-attachments/assets/0d24344f-5921-4b53-94c8-ad8153c36641)
 
 4. If successfully added, the person will appear in "Assigned Security Responders" list
 
-   ![image](https://github.com/user-attachments/assets/93f2575e-030d-4304-9ac5-35fc9a67e258)
+   ![11](https://github.com/user-attachments/assets/60cb5793-ff75-49c8-b006-85172c8b25bc)
 
 5. To remove a person as security responder, then click "Remove" button next to their name.
    * Note: 

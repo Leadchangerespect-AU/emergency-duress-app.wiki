@@ -120,7 +120,7 @@ You have 3 different options when making a distress call
 
 3. While you distress call is active (i.e. it has not be closed or cancelled), then red "Make Emergency Call" call button will be deactivated and the text on red button will say "Emergency Call Active"
 
-  ![07](https://github.com/user-attachments/assets/bbc53e47-d091-4d25-990c-c3b209b69dd2)
+   ![07](https://github.com/user-attachments/assets/bbc53e47-d091-4d25-990c-c3b209b69dd2)
 
 
 ### 2. Make an anonymous Emergency call
@@ -252,4 +252,4 @@ Note: Security Responders, can't cancel an Emergency call. They can will "Close"
 1. Click on the 3 dots at the top right hand corner in app
 2. A pop-up menu will be displayed and in there, select "Sign Out"
 
-  ![18](https://github.com/user-attachments/assets/47c510f0-5fee-4e26-b2cf-94ce66dbd70a)
+   ![18](https://github.com/user-attachments/assets/47c510f0-5fee-4e26-b2cf-94ce66dbd70a)

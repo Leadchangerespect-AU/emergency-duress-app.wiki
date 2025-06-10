@@ -20,11 +20,11 @@
 1. Open the app 
 2. Click on the "Sign In with Identity Provider"
 
-   ![image](https://github.com/user-attachments/assets/36fb7fa6-a3bf-4e58-b9db-e1b6c8ef935f)
+   ![01](https://github.com/user-attachments/assets/c5f08e23-3d9e-4342-a439-fddb7685f316)
 
 3. Enter your email address and password
 
-   ![image](https://github.com/user-attachments/assets/0c123038-82c7-4162-b18e-002a6404ff22)
+   ![02](https://github.com/user-attachments/assets/3a158a9d-70a8-464b-a126-cfce3e4ee092)
 
 4. If you provided the correct details and been assigned the correct role, you will be automatically logged into the app
    * If it is the first time you logged in, you will need to register
@@ -47,11 +47,11 @@
 
    * **Example of Security Responder's view**
      
-     ![image](https://github.com/user-attachments/assets/48d3c977-978a-4bcd-844c-807db04dc251)
+     ![03](https://github.com/user-attachments/assets/722204aa-904a-4f91-a2fa-51c938d3b139)
 
-   * **Example of Company Manager's view** (it has an additional filter for location as well as displaying emergency calls for all locations)
+   * **Example of Company Manager's view** (it has an additional filters for status and location as well as displaying emergency calls for all locations)
 
-     ![image](https://github.com/user-attachments/assets/e664c4fb-3d50-4ac6-9652-7b810abf39f6)
+     ![04](https://github.com/user-attachments/assets/2b90663f-0cf6-490b-944a-f294ed5182b7)
 
 3. Click on any of the filters at the top of the page to change what the incidents are displayed and also the sort order these
 
@@ -73,7 +73,7 @@
    
    **Example of the Incident report of an Emergency call that has been Closed:**
 
-      ![image](https://github.com/user-attachments/assets/73b417ff-51dc-4e97-91b9-61ad8e1a2335)
+      ![05](https://github.com/user-attachments/assets/e4af1887-cfb2-456a-8c4e-07e72d9f174f)
 
 4. To go back to previous page, click on the left arrow ( <-- ) at the top left of the page next to "Incident Details"
 
@@ -90,14 +90,14 @@
 2. Click on red "Resolve Incident" button on the right of the page
    * Note: the button will not be displayed if the incident has already been closed/cancelled
 
-   ![image](https://github.com/user-attachments/assets/2a5c9548-8365-483f-876a-88c117c788e2)
+   ![06](https://github.com/user-attachments/assets/3e472353-0f59-4b29-b12e-4b88b39cde53)
 
 3. Add a Closure note and click "Resolve Incident"
    * Note: the Closure note will be visible to End User who made the Emergency call
    
-   ![image](https://github.com/user-attachments/assets/de7a979b-3b88-4f3f-8904-05f35807c6e1)
+   ![07](https://github.com/user-attachments/assets/aa617fd6-5c03-4725-8a45-c8a3fca8286a)
 
 4. Incident is marked as closed
    * Note: It records that you closed it & the date you resolved it and the total duration from call being made up to it being closed/cancelled
   
-   ![image](https://github.com/user-attachments/assets/73b417ff-51dc-4e97-91b9-61ad8e1a2335)
+   ![08](https://github.com/user-attachments/assets/d1c6937f-3d78-48d3-b2a8-2418eea0c0de)

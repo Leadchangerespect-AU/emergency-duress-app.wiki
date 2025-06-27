@@ -51,7 +51,7 @@
 
 ## View more details about an Emergency call
 **Overview:**
-* Security Responder and Company Manager can see the same fields when they view the details of an Emergency call
+* Company Manager can see the same fields as a Security Responder when they view the details of an Emergency call
 
 **Step(s):**
 1. Log into web app as a Company Manager
@@ -70,28 +70,3 @@
       ![05](https://github.com/user-attachments/assets/e4af1887-cfb2-456a-8c4e-07e72d9f174f)
 
 4. To go back to previous page, click on the left arrow ( <-- ) at the top left of the page next to "Incident Details"
-
-
-## Resolving / Closing an Emergency / Incident
-**Overview:**
-* End user can cancel an emergency call
-* Once an emergency call has been closed/cancelled, it can not be reopened
-* It will record which user closed the incident and when
-* The total duration from call being made up to it being closed/cancelled will be visible in "Incident Details" page of an Emergency call
-
-**Step(s):**
-1. Follow the first 3 steps in section just above - [View more details about an Emergency call](#view-more-details-about-an-emergency-call)
-2. Click on red "Resolve Incident" button on the right of the page
-   * Note: the button will not be displayed if the incident has already been closed/cancelled
-
-   ![06](https://github.com/user-attachments/assets/3e472353-0f59-4b29-b12e-4b88b39cde53)
-
-3. Add a Closure note and click "Resolve Incident"
-   * Note: the Closure note will be visible to End User who made the Emergency call
-   
-   ![07](https://github.com/user-attachments/assets/aa617fd6-5c03-4725-8a45-c8a3fca8286a)
-
-4. Incident is marked as closed
-   * Note: It records that you closed it & the date you resolved it and the total duration from call being made up to it being closed/cancelled
-  
-   ![08](https://github.com/user-attachments/assets/d1c6937f-3d78-48d3-b2a8-2418eea0c0de)

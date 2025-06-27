@@ -1,17 +1,7 @@
-Below links will take you to the relevant sections in the detailed [User guide](./Guides-%E2%80%90-User-Guide-%E2%80%90-Village-Resident-or-End-User)
+A more detailed information can be found here: [User guide](./Guides-%E2%80%90-User-Guide-%E2%80%90-Village-Resident-or-End-User)
 
-1. [Install/access the app](./Guides-%E2%80%90-User-Guide-%E2%80%90-Village-Resident-or-End-User#installaccess-the-app)
-1. [Login](./Guides-%E2%80%90-User-Guide-%E2%80%90-Village-Resident-or-End-User#login)
-1. [Register](./Guides-%E2%80%90-User-Guide-%E2%80%90-Village-Resident-or-End-User#register)
-1. [Updating your profile](./Guides-%E2%80%90-User-Guide-%E2%80%90-Village-Resident-or-End-User#updating-your-profile)
-1. [Make an Emergency call](./Guides-%E2%80%90-User-Guide-%E2%80%90-Village-Resident-or-End-User#make-an-emergency-call)
-   1. [To do make an Emergency call when logged into app](./Guides-%E2%80%90-User-Guide-%E2%80%90-Village-Resident-or-End-User#1-to-do-make-an-emergency-call-when-logged-into-app)
-   1. [Make an anonymous Emergency call](./Guides-%E2%80%90-User-Guide-%E2%80%90-Village-Resident-or-End-User#2-make-an-anonymous-emergency-call)
-   1. [Make an Emergency call when not logged in](./Guides-%E2%80%90-User-Guide-%E2%80%90-Village-Resident-or-End-User#3-make-an-emergency-call-when-not-logged-in)
-1. [Cancel an Emergency call](./Guides-%E2%80%90-User-Guide-%E2%80%90-Village-Resident-or-End-User#cancel-an-emergency-call)
-1. [Viewing past incidents/duress call](./Guides-%E2%80%90-User-Guide-%E2%80%90-Village-Resident-or-End-User#viewing-past-incidentsduress-call)
-1. [Viewing additional Company information](./Guides-%E2%80%90-User-Guide-%E2%80%90-Village-Resident-or-End-User#viewing-additional-company-information)
-1. [Sharing GPS location / Diagnostic data](./Guides-%E2%80%90-User-Guide-%E2%80%90-Village-Resident-or-End-User#sharing-gps-location--diagnostic-data)
-   1. [Sharing GPS location](./Guides-%E2%80%90-User-Guide-%E2%80%90-Village-Resident-or-End-User#sharing-gps-location)
-   1. [Sharing of data for diagnostics](./Guides-%E2%80%90-User-Guide-%E2%80%90-Village-Resident-or-End-User#sharing-of-data-for-diagnostics)
-1. [Sign out of app](./Guides-%E2%80%90-User-Guide-%E2%80%90-Village-Resident-or-End-User#sign-out-of-app)
+![Quick Reference Guides - End User](https://github.com/user-attachments/assets/dd5b00b0-8a27-4448-8a04-11ece48fae6d)
+
+
+**Original**
+  [Quick Reference Guides - End User.pptx](https://github.com/user-attachments/files/20939943/Quick.Reference.Guides.-.End.User.pptx)

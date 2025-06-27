@@ -13,7 +13,6 @@
 ## Log into app
 **Overview:**
 * Security Responder - You need to be **assigned to a location** by a Company Administrator before you can access the Security Dashboard 
-* Company Manager - You need to be **assigned to to the Manager role** by a Company Administrator before you can access the Security Dashboard 
 * Sign in process may differ depending on the Identify Provider selected by Implementor. The below process is based on using the default Identity Provider (AuthO)
 
 **Step(s):**
@@ -38,20 +37,15 @@
 ## View list of emergency calls
 **Overview:**
 * Security Responder - You will be able to access/see only OPEN emergency calls that were made to **your** location(s)
-* Company Manager - You will be able to access/see ANY emergency calls that were made to **ALL** location(s)
 
 **Step(s):**
-1. Log into web app as either a Security Responder or Company Manager
+1. Log into web app as either a Security Responder
 2. The "Security Dashboard" page, by default only displays the "Open" incidents for given locations you have access to
    * Note: If you don't see the "Security Dashboard", then you may not have the correct role assigned to you. Please contact your company administrator.
 
    * **Example of Security Responder's view**
      
      ![03](https://github.com/user-attachments/assets/722204aa-904a-4f91-a2fa-51c938d3b139)
-
-   * **Example of Company Manager's view** (it has an additional filters for status and location as well as displaying emergency calls for all locations)
-
-     ![04](https://github.com/user-attachments/assets/2b90663f-0cf6-490b-944a-f294ed5182b7)
 
 3. Click on any of the filters at the top of the page to change what the incidents are displayed and also the sort order these
 
@@ -60,7 +54,7 @@
 * Security Responder and Company Manager can see the same fields when they view the details of an Emergency call
 
 **Step(s):**
-1. Log into web app as either a Security Responder or Company Manager
+1. Log into web app as either a Security Responder
 2. On the "Security Dashboard" page identify the incident/emergency call you want to see more details on
 3. Click on the "View Details" button to view more information about the emergency request. 
    1. The amount of information is dependent on what the Village Resident/End User opted to share. End Users can opt to

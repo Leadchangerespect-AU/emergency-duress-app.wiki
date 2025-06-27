@@ -51,7 +51,7 @@
 
 ## View more details about an Emergency call
 **Overview:**
-* Security Responder and Company Manager can see the same fields when they view the details of an Emergency call
+* Security Responder can see the same fields as a Company Manager when they view the details of an Emergency call
 
 **Step(s):**
 1. Log into web app as either a Security Responder

@@ -80,8 +80,8 @@
    ![09](https://github.com/user-attachments/assets/2cf2cc9c-d7c7-46f8-a014-5e9016700e7b)
 
 3. There are 2 methods of finding and adding a users as a security responder
-   1. If the person's name are displayed in "Available Security Responders", then click on "Add" button next to to the person you want to add
-   1. Search for the name of person you want to add. This will fiter the names in "Available Security Responders" list. Click "Add" button next to the person you want to add
+   1. If the person's name are displayed in "Available Security Responders", then click on "Add" button next to the person you want to add
+   1. Search for the name of person you want to add. This will filter the names in "Available Security Responders" list. Click "Add" button next to the person you want to add
 
    ![10](https://github.com/user-attachments/assets/0d24344f-5921-4b53-94c8-ad8153c36641)
 

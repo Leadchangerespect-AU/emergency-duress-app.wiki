@@ -7,7 +7,7 @@
 1. **Who can update locations:** Only "Admin" users can modify locations incl. managing Security Responders assigned to a given location
    * Refer to [Manage users](./Manage-users) for more information
 1. **Deleting a location:** A location can only be deleted if it had **NONE** Emergency calls / incidents made against it
-1. **Updating a location name:** A location's name can only be change if it has **NO ACTIVE** Emergency calls / incidents against it
+1. **Updating a location name:** A location's name can only be changed if it has **NO ACTIVE** Emergency calls / incidents against it
 1. **Updating a location phone number or email:** A location's phone number and email can be updated at anytime
 1. **Adding Security Responders:** Only persons that have logged in before (either in Web app/mobile app) can be added as a Security Responder, since lookup is based on names in Duress app database. The limitation is due to there being no generic way to search for users in different Identity Providers.
    * For more information refer to [Security Responder Management](./../blob/main/docs/features/security-responder-management.md)

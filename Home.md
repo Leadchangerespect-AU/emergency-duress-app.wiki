@@ -18,7 +18,7 @@
    1. [Company Manager](./Guides-%E2%80%90-User-Guide-%E2%80%90-Manager)
    1. [Company Administrator](./Guides-%E2%80%90-User-Guide-%E2%80%90-Company-Admin)
 
-2. *How to videos**
+2. **How to videos**
    1. [Village Resident / End User](./Guides-%E2%80%90-How-to-video-%E2%80%90-Village-Resident-or-End-User)
    1. [Security Responder](./Guides-%E2%80%90-How-to-video-%E2%80%90-Security-Responder-and-Company-Manager)
    1. [Company Administrator](./Guides-%E2%80%90-How-to-video-%E2%80%90-Company-Admin)

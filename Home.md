@@ -9,7 +9,7 @@
 ## Guides
 1. **Quick Reference Guides**
    1. [Village Resident / End User](./Guides-%E2%80%90-Quick-Reference-%E2%80%90-Village-Resident-End-User)
-   1. [Security Responder and Company Manager](./Guides-%E2%80%90-Quick-Reference-%E2%80%90-Security-Responder)
+   1. [Security Responder](./Guides-%E2%80%90-Quick-Reference-%E2%80%90-Security-Responder)
    1. [Company Administrator](./Guides-%E2%80%90-Quick-Reference-%E2%80%90-Company-Admin)
 
 1. **User Guides**

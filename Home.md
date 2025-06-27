@@ -9,14 +9,20 @@
 ## Guides
 1. **Quick Reference Guides**
    1. [Village Resident / End User](./Guides-%E2%80%90-Quick-Reference-%E2%80%90-Village-Resident-End-User)
-   2. [Security Responder and Company Manager](./Guides-%E2%80%90-Quick-Reference-%E2%80%90-Security-Responder-and-Company-Manager)
-   3. [Company Administrator](./Guides-%E2%80%90-Quick-Reference-%E2%80%90-Company-Admin)
+   1. [Security Responder and Company Manager](./Guides-%E2%80%90-Quick-Reference-%E2%80%90-Security-Responder-and-Company-Manager)
+   1. [Company Administrator](./Guides-%E2%80%90-Quick-Reference-%E2%80%90-Company-Admin)
 
-2. **User Guides (incl. How to videos)**
+2. **User Guides**
    1. [Village Resident / End User](./Guides-%E2%80%90-User-Guide-%E2%80%90-Village-Resident-or-End-User)
-   2. [Security Responder](./Guides-%E2%80%90-User-Guide-%E2%80%90-Security-Responder)
-   3. [Company Manager](./Guides-%E2%80%90-User-Guide-%E2%80%90-Manager)
-   4. [Company Administrator](./Guides-%E2%80%90-User-Guide-%E2%80%90-Company-Admin)
+   1. [Security Responder](./Guides-%E2%80%90-User-Guide-%E2%80%90-Security-Responder)
+   1. [Company Manager](./Guides-%E2%80%90-User-Guide-%E2%80%90-Manager)
+   1. [Company Administrator](./Guides-%E2%80%90-User-Guide-%E2%80%90-Company-Admin)
+
+2. *How to videos**
+   1. [Village Resident / End User](./Guides-%E2%80%90-How-to-video-%E2%80%90-Village-Resident-or-End-User)
+   1. [Security Responder](./Guides-%E2%80%90-How-to-video-%E2%80%90-Security-Responder-and-Company-Manager)
+   1. [Company Administrator](./Guides-%E2%80%90-How-to-video-%E2%80%90-Company-Admin)
+
 
 ## Maintenance / Troubleshooting
    1. [Getting started](./Getting-started), incl

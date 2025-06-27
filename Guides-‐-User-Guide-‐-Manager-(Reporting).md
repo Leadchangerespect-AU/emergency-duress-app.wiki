@@ -36,7 +36,7 @@
 
 ## View list of emergency calls
 **Overview:**
-* Company Manager - You will be able to access/see ANY emergency calls that were made to **ALL** location(s)
+* Company Manager - You will be able to access/see ANY (OPEN, CLOSED, CANCELLED) emergency calls that were made to **ALL** location(s)
 
 **Step(s):**
 1. Log into web app as a Company Manager

@@ -5,7 +5,6 @@
 1. [Updating your profile in app](#updating-your-profile-in-app)
 1. [View list of emergency calls](#view-list-of-emergency-calls)
 1. [View more details about an Emergency call](#view-more-details-about-an-emergency-call)
-1. [Resolving / Closing an Emergency / Incident](#resolving--closing-an-emergency--incident)
 
 ## Access the app
 * The URL to access the app, is TBD by Implementor

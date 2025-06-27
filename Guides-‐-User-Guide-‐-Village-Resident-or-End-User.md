@@ -51,7 +51,7 @@
 **Step(s):**
 1. The first time you successfully log into the app, you will be asked to register
 2. Enter your information
-3. Accept the Terms & Conditions and Privay Policy and click "Register"
+3. Accept the Terms & Conditions and Privacy Policy and click "Register"
 
    ![03](https://github.com/user-attachments/assets/3c8df2fd-0d2d-490b-8175-af2b420867b0)
 

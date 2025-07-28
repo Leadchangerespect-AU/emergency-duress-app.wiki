@@ -2,7 +2,7 @@
 It is for instances that you require security assistance if you do not feel safe, or if you feel threatened.
 
 **Will Responders know where to find me?**
-Your GPS location is sent only if there is an Security emergency situation raised so that responders can find you. You will need to allow location services at the device, browser and accepted at the APP level. If possible, please also communicate via phone or the chat room to help the Responder find you. 
+Your GPS location is sent only if there is a Security emergency situation raised so that responders can find you. You will need to allow location services at the device, browser and accepted at the APP level. If possible, please also communicate via phone to help the Responder find you. 
 
 **Some areas don't have internet, can I still use it?**
 If you have logged in and configured your profile, you will be able to access the Duress module and use the mobile device call functionality. The APP will display an OFFLINE banner if there is no internet connectivity.​
